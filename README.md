@@ -20,7 +20,7 @@
 #### 👷 Check out what I'm currently working on
 
 - [helios-ag/FMElfinderBundle](https://github.com/helios-ag/FMElfinderBundle) - :file_folder: ElFinderBundle provides ElFinder integration with TinyMCE, CKEditor, Summernote editors (1 week ago)
-- [helios-ag/sberbank-acquiring-go](https://github.com/helios-ag/sberbank-acquiring-go) - Клиент эквайринга Сбербанка на Go (Sberbank acquiring API client for GO) (3 weeks ago)
+- [helios-ag/sberbank-acquiring-go](https://github.com/helios-ag/sberbank-acquiring-go) - Клиент эквайринга Сбербанка на Go (Sberbank acquiring API client for GO) (4 weeks ago)
 - [helios-ag/FMTinyMCEBundle](https://github.com/helios-ag/FMTinyMCEBundle) - Easily add TinyMCE WYSIWYG Text Editor to your Symfony Project (2 months ago)
 
 #### 🌱 My latest projects
@@ -33,4 +33,4 @@
 
 - [helios-ag/FMElfinderBundle](https://github.com/helios-ag/FMElfinderBundle) ([13.0.3](https://github.com/helios-ag/FMElfinderBundle/releases/tag/13.0.3), 2 months ago) - :file_folder: ElFinderBundle provides ElFinder integration with TinyMCE, CKEditor, Summernote editors
 - [helios-ag/FMTinyMCEBundle](https://github.com/helios-ag/FMTinyMCEBundle) ([3.0](https://github.com/helios-ag/FMTinyMCEBundle/releases/tag/3.0), 2 months ago) - Easily add TinyMCE WYSIWYG Text Editor to your Symfony Project
-- [helios-ag/php_rutils](https://github.com/helios-ag/php_rutils) ([1.3](https://github.com/helios-ag/php_rutils/releases/tag/1.3), 7 months ago) - php rutils - russian text handler for PHP
+- [helios-ag/php_rutils](https://github.com/helios-ag/php_rutils) ([1.3](https://github.com/helios-ag/php_rutils/releases/tag/1.3), 8 months ago) - php rutils - russian text handler for PHP
